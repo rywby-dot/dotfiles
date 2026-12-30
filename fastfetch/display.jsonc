@@ -1,0 +1,16 @@
+{
+    "logo": {
+        "type": "none"
+    },
+    "display": {
+        "separator": "",
+        "pipe": true
+    },
+    "modules": [
+        {
+            "type": "display",
+            "key": " ",
+            "format": "{width}x{height}@{refresh-rate}Hz {inch}\""
+        }
+    ]
+}

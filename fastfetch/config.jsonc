@@ -1,0 +1,41 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "logo": {
+    "type": "auto",
+    "position": "left"
+  },
+  "modules": [
+    "title",
+    "os",
+    "host",
+    "kernel",
+    "uptime",
+    "packages",
+    "shell",
+    "editor",
+{
+    "type": "command",
+    "key": "Display",
+    "text": "fastfetch -c ~/.config/fastfetch/display.jsonc | sed 's/^ *//' | paste -sd '|' | sed 's/|/, /g'"
+},
+    "de",
+    "wm",
+    "wmtheme",
+    "theme",
+    "icons",
+{
+    "type": "font",
+    "key": "Font",
+    "format": "{font1}"
+},
+    "cursor",
+    "terminal",
+    // "terminalfont",
+    "cpu",
+    "gpu",
+    "memory",
+    "swap",
+    "disk",
+    "locale"
+  ]
+}
