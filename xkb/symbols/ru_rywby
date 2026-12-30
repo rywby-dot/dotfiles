@@ -1,0 +1,25 @@
+// JCUKEN with custom letter positions and punctuation.
+default partial alphanumeric_keys
+xkb_symbols "basic" {
+    include "ru(winkeys)"
+    name[Group1] = "Russian (rywby)";
+
+    replace key <LSGT> { [ Cyrillic_ef, Cyrillic_EF ] };
+    replace key <AC01> { [ Cyrillic_be, Cyrillic_BE ] };
+    replace key <AB08> { [ Cyrillic_yu, Cyrillic_YU ] };
+    replace key <AB09> { [ period, slash ] };
+    replace key <AB10> { [ comma, question ] };
+
+    replace key <AE01> { [ 1, exclam ] };
+    replace key <AE02> { [ 2, quotedbl ] };
+    replace key <AE03> { [ 3, numerosign ] };
+    replace key <AE04> { [ 4, semicolon ] };
+    replace key <AE05> { [ 5, percent ] };
+    replace key <AE06> { [ 6, colon ] };
+    replace key <AE07> { [ 7, question ] };
+    replace key <AE08> { [ 8, parenleft ] };
+    replace key <AE09> { [ 9, parenright ] };
+    replace key <AE10> { [ 0, ampersand ] };
+    replace key <AE11> { [ minus, underscore ] };
+    replace key <AE12> { [ equal, plus ] };
+};

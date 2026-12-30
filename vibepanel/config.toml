@@ -1,0 +1,232 @@
+# =============================================================================
+# vibepanel Configuration
+# =============================================================================
+#
+# Minimal starter config. For all available options, see:
+# https://github.com/prankstr/vibepanel/wiki/Configuration
+#
+# Commands:
+#   vibepanel --check-config         Validate configuration
+#   vibepanel --print-example-config Print this example config
+#
+# =============================================================================
+
+[bar]
+auto_hide = "never" # "never", "always", "smart" (stays shown while no tiled or overlapping floating window covers the bar)
+# hide_delay_ms = 150    # delay to hide after the pointer leaves
+# reveal_delay_ms = 150  # delay before revealing
+position = "left"         # "top", "bottom", "left", or "right"
+size = 34
+border_radius = 0
+background_opacity = 1.0 # 0.0 = transparent (islands), 1.0 = solid
+# outline = true         # Override theme.outline for the bar (omit = inherit)
+spacing = 8
+screen_margin = 0
+inset = 8
+padding = 0
+popover_offset = 0
+background_color = "#000000"
+
+[widgets]
+left = [
+  "workspaces",
+  # "window_title",
+  "taskbar",
+]
+center = [
+  "media",
+  "clock",
+  "weather"
+]
+right = [
+  "keyboard_layout",
+  "tray",
+  # "cpu",
+  "quick_settings",
+  "battery",
+  # "notifications",
+]
+border_radius = 32
+background_color = "#000000"
+background_opacity = 1.0
+# popover_background_opacity = 0.9  # Override popover opacity (default: max of bar and widget opacity)
+# outline = true                    # Override theme.outline for widgets (omit = inherit)
+
+# Per-widget options use [widgets.<name>] sections.
+# Example:
+[widgets.quick_settings]
+network = true
+bluetooth = true
+vpn = false
+audio = true
+mic = true
+brightness = true
+power = true
+idle_inhibitor = true
+updates = false
+vpn_close_on_connect = true
+audio_scroll_percentage = 5
+remember_expanded_state = true
+shutdown_command = "systemctl poweroff"
+reboot_command = "systemctl reboot"
+suspend_command = "swaylock & sleep 1 && systemctl suspend"
+lock_command = "swaylock"
+logout_command = ""
+# background_color = "#1e1e2e"
+
+[widgets.tray]
+pixmap_icon_size = 18
+
+[widgets.keyboard_layout]
+show_icon = false
+format = "long"
+
+[widgets.taskbar]
+icon_size = 22
+# background_color = "#4c4c4c"
+# background_opacity = 1.0
+
+# [widgets.window_title]
+# show_icon = false
+# template = "{display}"
+# show_app_fallback = true
+
+[widgets.clock]
+#   format = "%H:%M"
+show_weather = true # Embed weather content in the clock/calendar popover
+#   calendar_events = false # Disable automatic DankCalendar event discovery
+#   # When "clock" and "weather" are in the same explicit group, they merge
+#   # into one calendar/weather button unless show_weather = false is set.
+#   outline_color = "accent"  # Per-widget outline color: "subtle" | "accent" | "foreground" | "#rrggbb"
+#
+[widgets.battery]
+disabled = false
+alerts = true
+low_threshold = 20
+critical_threshold = 5
+#
+#
+#   [widgets.media]
+#   visualizer = true  # Enable/disable cava audio visualizer (default: true)
+#
+#   [widgets.cpu]
+#   stable_width = false # Disable width stabilization; default stabilizes common 2-digit metric values
+#   # Also supported by [widgets.memory] and [widgets.gpu]
+#
+#   [widgets.disk]
+#   path = "/home"   # Filesystem containing this path (default: "/")
+#   format = "free"  # "percentage" (default), "free", or "used/total"
+#   stable_width = true  # default: false
+#   # More drives: add "disk-<id>" widgets, each with its own [widgets.disk-<id>] table
+#
+#   [widgets.gpu]
+#   devices = "auto"  # "auto" (default), "all", or zero-based indices such as [0, 1]
+#   # "all" checks every GPU while the GPU widget or system popover is active. Runtime-suspended
+#   # GPUs skip vendor polling, but active secondary GPUs are queried and may use more power than "auto".
+#
+#   [widgets.workspaces]
+#   label_type = "index"  # "none" (dots, default), "icons", "name", or "index"
+#   show_windows = true   # Show app icons for each workspace's windows (Niri, MangoWC, Sway, Hyprland, Umbriel)
+#   max_windows = 5       # Icons per workspace, the rest show as "+N" (default: 3, 0 = unlimited)
+#   group_by_app = true   # One icon per app; clicking it cycles through its windows
+#   icon_size = 16        # Window icon size in px (default: matches the label, ~half of bar.size; capped to fit the bar)
+#
+#   [widgets.notifications]
+#   toast_position = "top-right"  # "top-left", "top-center", "top-right", "bottom-left", "bottom-center", "bottom-right"
+#
+#   [widgets.mango_layout]
+#   # Mango-only per-output layout chooser. Add "mango_layout" to a widget section above.
+#   show_icon = true
+#   show_label = true
+#   # Selecting from another output focuses that output before changing its active tag layout.
+#   layouts = ["tile", "scroller", "grid", "monocle", "dwindle"]
+#
+# Custom widgets use the "custom-" prefix for user-defined buttons:
+#   right = ["custom-os", "tray", "clock"]
+#
+#   [widgets.custom-os]
+#   image = "/usr/share/pixmaps/distro-logo.svg"  # file path (PNG, SVG, etc.)
+#   tooltip = "My Distro"
+#
+#   [widgets.custom-weather]
+#   exec = "curl -s 'wttr.in/?format=1'"
+#   template = " {output}"
+#   interval = 600
+#   on_click = "xdg-open https://wttr.in"
+#   tooltip = "Weather"
+#   max_chars = 30
+#
+# See documentation for all widget options.
+
+[theme]
+mode = "dark" # "auto", "dark", "light", "gtk"
+#               "auto" = wallpaper-adaptive theming
+#               (detects from hyprpaper, awww/swww, wpaperd, waypaper)
+scheme = "dark" # Material You polarity: "dark", "light", or "gtk" (auto mode only)
+#                  "gtk" follows your GTK/system dark or light preference;
+#                  if no preference is set, it's derived from wallpaper luminance
+#wallpaper = "/path/to/image.png"  # Explicit wallpaper for auto mode (default: auto-detect)
+accent = "#adabe0" # "gtk", "none", or hex color (overrides wallpaper accent in auto mode)
+animations = false  # Enable/disable all CSS transitions and animations
+ripple = false      # Enable/disable Material Design ripple effect on click
+blur = false       # Enable compositor blur via ext-background-effect-v1 (requires niri with blur)
+outline = false             # Decorative outline on bar, widgets, and surfaces (CSS border)
+#outline_width = 1           # Outline width in pixels (0..=4; 0 disables visibly)
+#outline_color = "accent"    # "subtle" | "accent" | "foreground" | "#rrggbb"
+#outline_opacity = 1.0        # 0.0 = transparent, 1.0 = opaque
+
+[theme.typography]
+font_family = "IosevkaTerm Nerd Font" # Empty string inherits the system font
+font_scale = 0.6          # Text size as a multiplier of widget height
+
+[theme.icons]
+theme = "material" # "material" or "gtk"
+weight = 400       # Material icon stroke weight (100-700)
+
+[osd]
+enabled = true
+position = "bottom" # "bottom", "top", "left", "right"
+show_value = true  # Show current value after the bar
+timeout_ms = 1000
+
+[audio]
+# Allow output and microphone volume over 100% (over-amplification), capped at PulseAudio's recommended UI max.
+allow_overdrive = true
+
+[polkit]
+# Handle polkit authentication prompts (pkexec, systemctl, mounting, ...) in VibePanel.
+# Only one agent can run per session: disable other agents (polkit-gnome, hyprpolkitagent, ...) first.
+enabled = false
+
+[power]
+# Power actions shown in quick settings and the power menu (`vibepanel power-menu`), in this order.
+# Holding the quick settings power toggle runs the first available action.
+# In the power menu, keys 1-6 run actions immediately by configured position.
+# A hidden action leaves its key unused.
+# Valid actions: "shutdown", "reboot", "suspend", "hibernate", "lock", "logout".
+# Hibernate is hidden automatically when the system can't hibernate.
+actions = ["shutdown", "reboot", "suspend", "lock", "logout", "hibernate"]
+# shutdown_command = "systemctl poweroff"
+# reboot_command = "systemctl reboot"
+# suspend_command = "systemctl suspend"
+# hibernate_command = "systemctl hibernate"
+# lock_command = "loginctl lock-session"
+# logout_command = "niri msg action quit"  # unset/empty = compositor IPC logout
+
+[weather]
+# Shared weather data settings for the weather widget and weather-enabled surfaces.
+auto_locate = false     # Use GeoClue/IP fallback when no location or coordinates are configured.
+location = "Danilovgrad"
+# latitude = 52.5200
+# longitude = 13.4050
+# units = "metric"       # "metric" or "imperial"
+# refresh_interval = 900  # Seconds; minimum 600
+
+[advanced]
+compositor = "auto"  # "auto", "hyprland", "niri", "mango", "sway", "miracle", "scroll", "umbriel", "generic"
+# "generic" is the fallback backend (ext-workspace-v1, wlr-foreign-toplevel) for other compositors.
+
+# Custom CSS: place style.css in same directory as this file. Relative @import
+# paths resolve from the importing stylesheet, and imported files hot-reload.
+# GTK does not expand ~ in import paths.
+# See documentation for available CSS variables and classes.

@@ -1,0 +1,22 @@
+// Colemak-DH with the ISO angle mod: Z X C D V on LSGT AB01..AB04.
+default partial alphanumeric_keys
+xkb_symbols "basic" {
+    include "us(colemak_dh)"
+    name[Group1] = "English (rywby Colemak-DH)";
+
+    // The base layout already provides the angle-mod letter positions.
+    replace key <AB05> { [ asciitilde, grave ] };
+
+    replace key <AE01> { [ 1, exclam ] };
+    replace key <AE02> { [ 2, at ] };
+    replace key <AE03> { [ 3, numbersign ] };
+    replace key <AE04> { [ 4, dollar ] };
+    replace key <AE05> { [ 5, percent ] };
+    replace key <AE06> { [ 6, asciicircum ] };
+    replace key <AE07> { [ 7, asterisk ] };
+    replace key <AE08> { [ 8, parenleft ] };
+    replace key <AE09> { [ 9, parenright ] };
+    replace key <AE10> { [ 0, ampersand ] };
+    replace key <AE11> { [ minus, underscore ] };
+    replace key <AE12> { [ equal, plus ] };
+};

@@ -1,0 +1,60 @@
+// Serbian Latin on the customized Russian JCUKEN positions.
+// Install this file as /usr/share/X11/xkb/symbols/hr; select hr (basic).
+// Unassigned positions are explicitly cleared, including inherited symbols.
+default partial alphanumeric_keys
+xkb_symbols "basic" {
+    name[Group1] = "Serbian (Latin, custom JCUKEN)";
+
+    key <AE01> { [ 1, exclam ] };
+    key <AE02> { [ 2, at ] };
+    key <AE03> { [ 3, numbersign ] };
+    key <AE04> { [ 4, dollar ] };
+    key <AE05> { [ 5, percent ] };
+    key <AE06> { [ 6, asciicircum ] };
+    key <AE07> { [ 7, slash ] };
+    key <AE08> { [ 8, parenleft ] };
+    key <AE09> { [ 9, parenright ] };
+    key <AE10> { [ 0, ampersand ] };
+    key <AE11> { [ minus, underscore ] };
+    key <AE12> { [ equal, plus ] };
+    key <BKSL> { [ backslash, slash ] };
+    key <AB10> { [ slash, question ] }; // ф -> /, Shift -> ?
+    replace key <LSGT> { [ x, X ] }; // ю: x,X
+    // replace key <LSGT> { [ lowercase_keysym, uppercase_keysym ] }; // ю: future assignment
+    key <TLDE> { [ grave, asciitilde ] }; // ё -> `, Shift -> ~
+    key <AD01> { [ comma, comma ] }; // й -> j
+    key <AD02> { [ c, C ] }; // ц -> c
+    key <AD03> { [ u, U ] }; // у -> u
+    key <AD04> { [ k, K ] }; // к -> k
+    key <AD05> { [ e, E ] }; // е -> e
+    key <AD06> { [ n, N ] }; // н -> n
+    key <AD07> { [ g, G ] }; // г -> g
+    key <AD08> { [ scaron, Scaron ] }; // ш -> š
+    key <AD09> { [ dstroke, Dstroke ] }; // щ -> đ
+    key <AD10> { [ z, Z ] }; // з -> z
+    key <AD11> { [ h, H ] }; // х -> h
+    replace key <AD12> { [ w, W ] }; // ъ: w,W
+    // replace key <AD12> { [ lowercase_keysym, uppercase_keysym ] }; // ъ: future assignment
+    key <AC01> { [ b, B ] }; // б -> b
+    key <AC02> { [ j, J ] }; // ы -> j
+    key <AC03> { [ v, V ] }; // в -> v
+    key <AC04> { [ a, A ] }; // а -> a
+    key <AC05> { [ p, P ] }; // п -> p
+    key <AC06> { [ r, R ] }; // р -> r
+    key <AC07> { [ o, O ] }; // о -> o
+    key <AC08> { [ l, L ] }; // л -> l
+    key <AC09> { [ d, D ] }; // д -> d
+    key <AC10> { [ zcaron, Zcaron ] }; // ж -> ž
+    replace key <AC11> { [ cacute, Cacute ] }; // э -> ć, Shift -> Ć
+    key <AB01> { [ f, F ] }; // я -> f
+    key <AB02> { [ ccaron, Ccaron ] }; // ч -> č
+    key <AB03> { [ s, S ] }; // с -> s
+    key <AB04> { [ m, M ] }; // м -> m
+    key <AB05> { [ i, I ] }; // и -> i
+    key <AB06> { [ t, T ] }; // т -> t
+    key <AB07> { [ y, Y ] }; // ь -> y
+    key <AB08> { [ comma, less ] };
+    key <AB09> { [ period, greater ] };
+
+    include "kpdl(comma)"
+};

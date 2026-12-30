@@ -1,0 +1,41 @@
+font=IosevkaTerm Nerd Font 12
+background-color=#000000
+text-color=#ffffff
+width=350
+height=150
+outer-margin=20
+margin=0
+padding=10
+border-size=2
+border-color=#80c8ff
+border-radius=0
+progress-color=over #80c8ff
+icons=1
+# icon-path=/usr/share/icons/Papirus:/usr/share/icons/hicolor
+max-icon-size=48
+icon-border-radius=0
+# markup=1
+# actions=1
+# format=<b>%s</b>\n%b
+# hidden-format=(+%h)
+max-visible=3
+max-history=500
+# Add expired notifications to history
+history=1
+sort=-time
+default-timeout=3000
+ignore-timeout=1
+layer=overlay
+anchor=bottom-right
+
+[urgency=critical]
+default-timeout=0
+ignore-timeout=1
+
+[urgency=normal]
+default-timeout=5000
+ignore-timeout=1
+
+[urgency=low]
+default-timeout=3000
+ignore-timeout=1
