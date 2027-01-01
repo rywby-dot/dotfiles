@@ -11,14 +11,18 @@ if [[ "$1" == "start-yazi" ]]; then
     f
 fi
 
-# Lines configured by zsh-newuser-install
 # Environment
+# Java
+export JAVA_HOME="/usr/lib/jvm/java-17-openjdk"
+export PATH="$JAVA_HOME/bin:$PATH"
+
+# Android SDK
+export ANDROID_HOME="$HOME/Android/Sdk"
+export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
+export PATH="$ANDROID_HOME/emulator:$PATH"
+export PATH="$PATH:$ANDROID_HOME/platform-tools"
+
 export PATH="$HOME/.local/bin:$HOME/.cargo/bin:$PATH"
-# export JAVA_HOME=/usr/lib/jvm/openjdk21
-# export PATH="$JAVA_HOME/bin:$PATH"
-# export ANDROID_HOME="$HOME/Android/Sdk"
-# export ANDROID_SDK_ROOT="$ANDROID_HOME"
-# export PATH="$ANDROID_HOME/platform-tools:$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
 export EDITOR=nvim
 export VISUAL=nvim
 export BROWSER=helium

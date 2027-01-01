@@ -1,3 +1,10 @@
+# WARNING!
+# I use NOT original vibepanel.
+# My config WIL NOT work with default vibepanel
+#
+# simplified_actions = true       <--
+# always_expand = ["bluetooth"]   <--
+#
 # =============================================================================
 # vibepanel Configuration
 # =============================================================================
@@ -66,7 +73,9 @@ idle_inhibitor = true
 updates = false
 vpn_close_on_connect = true
 audio_scroll_percentage = 5
-remember_expanded_state = true
+simplified_actions = true
+always_expand = ["bluetooth"]
+remember_expanded_state = false
 shutdown_command = "systemctl poweroff"
 reboot_command = "systemctl reboot"
 suspend_command = "swaylock & sleep 1 && systemctl suspend"
